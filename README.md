@@ -1,0 +1,79 @@
+# ApexRent – wypożyczalnia samochodów sportowych
+
+Projekt indywidualny z przedmiotu **Techniki WWW**.
+Strona wypożyczalni aut sportowych (np.: Toyota GR Supra, Porsche 911, Nissan GT-R, Chevrolet Corvette C8, Audi R8, Ford Mustang GT).
+
+**Autor:** Bastian Can Haltof
+
+## Technologie
+
+HTML5, CSS3 (Flexbox, Grid), Bootstrap 5, JavaScript (tylko komponenty Bootstrapa).
+
+## Struktura projektu
+
+```
+.
+├── index.html          # strona główna
+├── flota.html          # lista aut
+├── auto.html           # szczegóły auta
+├── kontakt.html        # formularz kontaktowy
+├── css/
+│   └── style.css
+├── img/                # zdjęcia i grafiki
+├── mockups/            # mockupy (desktop i mobile)
+└── README.md
+```
+
+## Mockupy
+
+Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mobile (390 px).
+
+| Desktop | Mobile |
+|---|---|
+| ![Strona główna](mockups/desktop-01-strona-glowna.png) | ![Strona główna](mockups/mobile-01-strona-glowna.png) |
+| ![Flota](mockups/desktop-02-flota.png) | ![Flota](mockups/mobile-02-flota.png) |
+| ![Szczegóły auta](mockups/desktop-03-szczegoly-auta.png) | ![Szczegóły auta](mockups/mobile-03-szczegoly-auta.png) |
+| ![Kontakt](mockups/desktop-04-kontakt.png) | ![Kontakt](mockups/mobile-04-kontakt.png) |
+| ![Pop-up](mockups/desktop-05-popup.png) | |
+
+## Wymagania projektu i status realizacji
+
+### Budowanie strony
+- [ ] Spójność, pragmatyczność i intuicyjność (min. 2 podstrony: strona główna, flota, szczegóły auta, kontakt)
+- [ ] Responsywność (desktop / mobile, media queries)
+- [ ] Flexbox lub Grid w CSS
+- [ ] Dostępność (atrybuty `alt`, ARIA, kontrast, nawigacja klawiaturą, skip-link)
+
+### HTML
+- [ ] Hierarchiczna struktura nagłówków (`h1`, `h2`, `h3`…)
+- [ ] Semantyczny HTML (`header`, `nav`, `main`, `section`, `article`, `footer`)
+
+### CSS
+- [ ] Dziedziczenie i różne połączenia selektorów
+- [ ] Zdjęcia i grafiki w odpowiednich miejscach (z atrybutem `alt`)
+- [ ] Spójna paleta kolorów (czerń, grafit, czerwony akcent `#e10600`)
+- [ ] Pseudoklasy (`:hover`, `:focus`) i płynne przejścia (`transition`)
+- [ ] Zróżnicowana stylizacja tekstu (czcionki, waga, rozmiar)
+
+### Bootstrap
+- [ ] Formularz kontaktowy
+- [ ] Pop-up (modal) potwierdzenia wysłania formularza
+
+### Dodatkowo
+- [ ] Pseudoelementy (`::before`, `::after`)
+
+## Etapy prac
+
+1. [x] Mockupy
+2. [ ] Struktura repozytorium i szkielet HTML (semantyka, nagłówki, podstrony)
+3. [ ] Paleta kolorów, typografia, style bazowe
+4. [ ] Layout (Flexbox / Grid) i nawigacja
+5. [ ] Zdjęcia, karty aut, `alt`
+6. [ ] Responsywność
+7. [ ] Bootstrap: formularz i modal
+8. [ ] Animacje, `:hover`, `transition`, pseudoelementy
+9. [ ] Dostępność i dopracowanie README
+
+## Uruchomienie
+
+Projekt jest statyczny – wystarczy otworzyć `index.html` w przeglądarce.
