@@ -1,1 +1,164 @@
-/* Style – etap 3 */
+/*paleta*/
+:root {
+  --bg: #0d0d0f;
+  --surface: #17171b;
+  --border: #26262c;
+  --text: #f5f5f5;
+  --muted: #9a9aa3;
+  --accent: #e10600;
+
+  --font-main: Arial, Helvetica, sans-serif;
+}
+
+/*reset*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1, h2, h3,
+p, ul, ol, dl, dd {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+/*style bazowe*/
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/*typogrfia*/
+h1, h2, h3 {
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+p {
+  color: var(--muted);
+}
+
+a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/*zróżnicowane selektory*/
+
+/*logo*/
+header > a {
+  font-weight: 900;
+  font-size: 1.4rem;
+  letter-spacing: 3px;
+}
+
+header > a span {
+  color: var(--accent);
+}
+
+/*nawigacja*/
+header nav a {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+header nav a[aria-current="page"] {
+  color: var(--text);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 4px;
+}
+
+/*sekcje w main*/
+main > section {
+  padding: 4rem;
+}
+
+main > section:nth-of-type(even) {
+  background-color: var(--surface);
+}
+
+/*akapit*/
+h1 + p,
+h2 + p {
+  margin-top: 0.5rem;
+}
+
+/*akapit hero w kolorze akcentu*/
+main > section:first-child > p:first-child {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/*karty aut*/
+article {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+article h3 {
+  color: var(--text);
+}
+
+/*cena*/
+article > p:nth-of-type(2) {
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+/*numeracja krokow*/
+ol li h3 {
+  color: var(--accent);
+}
+
+/*dane techniczne*/
+dt {
+  color: var(--muted);
+}
+
+dd {
+  font-weight: 700;
+}
+
+/*telefon*/
+a[href^="tel"] {
+  color: var(--text);
+  font-weight: 700;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+footer address {
+  font-style: normal;
+}
