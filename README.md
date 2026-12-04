@@ -45,8 +45,8 @@ Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mob
 - [ ] Dostępność (atrybuty `alt`, ARIA, kontrast, nawigacja klawiaturą, skip-link)
 
 ### HTML
-- [ ] Hierarchiczna struktura nagłówków (`h1`, `h2`, `h3`…)
-- [ ] Semantyczny HTML (`header`, `nav`, `main`, `section`, `article`, `footer`)
+- [x] Hierarchiczna struktura nagłówków (`h1`, `h2`, `h3`…)
+- [x] Semantyczny HTML (`header`, `nav`, `main`, `section`, `article`, `footer`)
 
 ### CSS
 - [ ] Dziedziczenie i różne połączenia selektorów
@@ -65,7 +65,7 @@ Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mob
 ## Etapy prac
 
 1. [x] Mockupy
-2. [ ] Struktura repozytorium i szkielet HTML (semantyka, nagłówki, podstrony)
+2. [x] Struktura repozytorium i szkielet HTML (semantyka, nagłówki, podstrony)
 3. [ ] Paleta kolorów, typografia, style bazowe
 4. [ ] Layout (Flexbox / Grid) i nawigacja
 5. [ ] Zdjęcia, karty aut, `alt`
