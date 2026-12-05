@@ -15,7 +15,12 @@ HTML5, CSS3 (Flexbox, Grid), Bootstrap 5, JavaScript (tylko komponenty Bootstrap
 .
 ├── index.html          # strona główna
 ├── flota.html          # lista aut
-├── auto.html           # szczegóły auta
+├── toyota-gr-supra.html  # szczegóły auta (po jednej stronie na auto)
+├── porsche-911.html
+├── nissan-gt-r.html
+├── chevrolet-corvette-c8.html
+├── audi-r8.html
+├── ford-mustang-gt.html
 ├── kontakt.html        # formularz kontaktowy
 ├── css/
 │   └── style.css
