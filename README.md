@@ -41,6 +41,10 @@ Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mob
 | ![Kontakt](mockups/desktop-04-kontakt.png) | ![Kontakt](mockups/mobile-04-kontakt.png) |
 | ![Pop-up](mockups/desktop-05-popup.png) | |
 
+## Grafiki
+
+Ilustracje aut to rendery z [Car Image API](https://carimage.dev) (plan Free, użycie niekomercyjne w projekcie zaliczeniowym). To nie są zdjęcia ani materiały producentów. Nazwy marek i modeli należą do ich właścicieli.
+
 ## Wymagania projektu i status realizacji
 
 ### Budowanie strony
@@ -54,9 +58,9 @@ Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mob
 - [x] Semantyczny HTML (`header`, `nav`, `main`, `section`, `article`, `footer`)
 
 ### CSS
-- [ ] Dziedziczenie i różne połączenia selektorów
-- [ ] Zdjęcia i grafiki w odpowiednich miejscach (z atrybutem `alt`)
-- [ ] Spójna paleta kolorów (czerń, grafit, czerwony akcent `#e10600`)
+- [x] Dziedziczenie i różne połączenia selektorów
+- [x] Zdjęcia i grafiki w odpowiednich miejscach (z atrybutem `alt`)
+- [x] Spójna paleta kolorów (czerń, grafit, czerwony akcent `#e10600`)
 - [ ] Pseudoklasy (`:hover`, `:focus`) i płynne przejścia (`transition`)
 - [ ] Zróżnicowana stylizacja tekstu (czcionki, waga, rozmiar)
 
@@ -73,7 +77,7 @@ Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mob
 2. [x] Struktura repozytorium i szkielet HTML (semantyka, nagłówki, podstrony)
 3. [x] Paleta kolorów, typografia, style bazowe
 4. [x] Layout (Flexbox / Grid) i nawigacja
-5. [ ] Zdjęcia, karty aut, `alt`
+5. [x] Zdjęcia, karty aut, `alt`
 6. [ ] Responsywność
 7. [ ] Bootstrap: formularz i modal
 8. [ ] Animacje, `:hover`, `transition`, pseudoelementy

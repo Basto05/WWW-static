@@ -268,7 +268,7 @@ main > section:nth-of-type(even) article {
 
 /*szczegoly auta*/
 main > article {
-  max-width: 50rem;
+  max-width: 60rem;
   margin: 4rem auto;
   padding: 2rem;
 }
@@ -316,4 +316,27 @@ body {
 
 main {
   flex: 1;
+}
+
+/*obrazy aut*/
+article img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: radial-gradient(circle at 50% 60%, #2a2a31, var(--surface) 70%);
+  border-radius: 6px;
+}
+
+.cards article img {
+  margin-bottom: 0.5rem;
+}
+
+/*galeria na stronie auta*/
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
 }
