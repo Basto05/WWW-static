@@ -39,9 +39,9 @@ Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mob
 ## Wymagania projektu i status realizacji
 
 ### Budowanie strony
-- [ ] Spójność, pragmatyczność i intuicyjność (min. 2 podstrony: strona główna, flota, szczegóły auta, kontakt)
+- [x] Spójność, pragmatyczność i intuicyjność (min. 2 podstrony: strona główna, flota, szczegóły auta, kontakt)
 - [ ] Responsywność (desktop / mobile, media queries)
-- [ ] Flexbox lub Grid w CSS
+- [x] Flexbox lub Grid w CSS
 - [ ] Dostępność (atrybuty `alt`, ARIA, kontrast, nawigacja klawiaturą, skip-link)
 
 ### HTML
@@ -66,8 +66,8 @@ Wykonane przed implementacją strony, w dwóch wersjach: desktop (1280 px) i mob
 
 1. [x] Mockupy
 2. [x] Struktura repozytorium i szkielet HTML (semantyka, nagłówki, podstrony)
-3. [ ] Paleta kolorów, typografia, style bazowe
-4. [ ] Layout (Flexbox / Grid) i nawigacja
+3. [x] Paleta kolorów, typografia, style bazowe
+4. [x] Layout (Flexbox / Grid) i nawigacja
 5. [ ] Zdjęcia, karty aut, `alt`
 6. [ ] Responsywność
 7. [ ] Bootstrap: formularz i modal
