@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-bs-theme="dark">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Kontakt – ApexRent</title>
     <meta name="description" content="ApexRent – wypożyczalnia samochodów sportowych w Krakowie.">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
     <header>
       <a href="index.html">APEX<span>RENT</span></a>
-      <nav aria-label="Nawigacja główna">
+      <button class="menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Przełącz menu"><span></span></button>
+      <nav id="menu" class="collapse" aria-label="Nawigacja główna">
         <ul>
           <li><a href="index.html">Strona główna</a></li>
           <li><a href="flota.html">Flota</a></li>
@@ -22,14 +24,68 @@
       <section class="two-col">
         <h1>Kontakt i rezerwacja</h1>
         <section>
+          <h2>Formularz rezerwacji</h2>
+          <form id="formularz" class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-12">
+                <label for="imie" class="form-label">Imię i nazwisko</label>
+                <input type="text" class="form-control" id="imie" name="imie" autocomplete="name" required>
+                <div class="invalid-feedback">Podaj imię i nazwisko.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">E-mail</label>
+                <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                <div class="invalid-feedback">Podaj poprawny adres e-mail.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="telefon" class="form-label">Telefon (opcjonalnie)</label>
+                <input type="tel" class="form-control" id="telefon" name="telefon" autocomplete="tel">
+              </div>
+              <div class="col-12">
+                <label for="auto" class="form-label">Wybrane auto</label>
+                <select class="form-select" id="auto" name="auto" required>
+              <option value="" selected disabled>Wybierz auto</option>
+              <option value="toyota-gr-supra">Toyota GR Supra</option>
+              <option value="porsche-911">Porsche 911 Carrera S</option>
+              <option value="nissan-gt-r">Nissan GT-R</option>
+              <option value="chevrolet-corvette-c8">Chevrolet Corvette C8</option>
+              <option value="audi-r8">Audi R8 V10</option>
+              <option value="ford-mustang-gt">Ford Mustang GT</option>
+                </select>
+                <div class="invalid-feedback">Wybierz auto z listy.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="od" class="form-label">Odbiór</label>
+                <input type="date" class="form-control" id="od" name="od" required>
+                <div class="invalid-feedback">Podaj datę odbioru.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="do" class="form-label">Zwrot</label>
+                <input type="date" class="form-control" id="do" name="do" required>
+                <div class="invalid-feedback">Podaj datę zwrotu (nie wcześniejszą niż odbiór).</div>
+              </div>
+              <div class="col-12">
+                <label for="wiadomosc" class="form-label">Wiadomość</label>
+                <textarea class="form-control" id="wiadomosc" name="wiadomosc" rows="4"></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="zgoda" required>
+                  <label class="form-check-label" for="zgoda">Zgadzam się na kontakt w sprawie rezerwacji.</label>
+                  <div class="invalid-feedback">Zgoda jest wymagana.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn">Wyślij zapytanie</button>
+              </div>
+            </div>
+          </form>
+        </section>
+        <section>
           <h2>Dane kontaktowe</h2>
           <p>ul. Przykładowa 1, Kraków</p>
           <p>kontakt@apexrent.pl</p>
           <p>Pon–Sob 9:00–18:00</p>
-        </section>
-        <section>
-          <h2>Formularz</h2>
-          <p>Formularz zostanie dodany w etapie 7.</p>
         </section>
       </section>
     </main>
@@ -37,5 +93,23 @@
       <p>&copy; 2026 ApexRent Kraków</p>
       <address>ul. Przykładowa 1, Kraków, tel. <a href="tel:+48123456789">+48 123 456 789</a></address>
     </footer>
+    <div class="modal fade" id="potwierdzenie" tabindex="-1" aria-labelledby="potwierdzenie-tytul" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="potwierdzenie-tytul">Dziękujemy!</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+          </div>
+          <div class="modal-body">
+            <p>Twoje zapytanie zostało wysłane. Odpowiemy w ciągu 24 godzin.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn" data-bs-dismiss="modal">Zamknij</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/formularz.js"></script>
   </body>
 </html>

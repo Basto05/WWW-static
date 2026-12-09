@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-bs-theme="dark">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Strona główna – ApexRent</title>
     <meta name="description" content="ApexRent – wypożyczalnia samochodów sportowych w Krakowie.">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
     <header>
       <a href="index.html">APEX<span>RENT</span></a>
-      <nav aria-label="Nawigacja główna">
+      <button class="menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Przełącz menu"><span></span></button>
+      <nav id="menu" class="collapse" aria-label="Nawigacja główna">
         <ul>
           <li><a href="index.html" aria-current="page">Strona główna</a></li>
           <li><a href="flota.html">Flota</a></li>
@@ -65,5 +67,6 @@
       <p>&copy; 2026 ApexRent Kraków</p>
       <address>ul. Przykładowa 1, Kraków, tel. <a href="tel:+48123456789">+48 123 456 789</a></address>
     </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
   </body>
 </html>

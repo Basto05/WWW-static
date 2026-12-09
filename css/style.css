@@ -376,15 +376,18 @@ article img {
   }
 
   header {
-    flex-direction: column;
-    gap: 0.75rem;
+    flex-wrap: wrap;
     padding: 1rem;
   }
 
+  header nav {
+    flex-basis: 100%;
+  }
+
   header nav ul {
-    gap: 1.25rem;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-top: 1rem;
   }
 
   main > section,
@@ -427,4 +430,127 @@ article img {
     padding: 1.5rem 1rem;
     text-align: center;
   }
+}
+
+/*bootstrap - dopasowanie do palety*/
+[data-bs-theme="dark"] {
+  --bs-body-bg: var(--bg);
+  --bs-body-color: var(--text);
+  --bs-border-color: #3a3a42;
+  --bs-link-color-rgb: 245, 245, 245;
+  --bs-link-hover-color-rgb: 225, 6, 0;
+}
+
+address {
+  margin: 0;
+}
+
+dt {
+  font-weight: 400;
+}
+
+/*przyciski - kolory stanow bootstrapa*/
+.btn {
+  --bs-btn-color: var(--text);
+  --bs-btn-hover-color: var(--text);
+  --bs-btn-hover-bg: #b80500;
+  --bs-btn-hover-border-color: #b80500;
+  --bs-btn-active-color: var(--text);
+  --bs-btn-active-bg: #b80500;
+  --bs-btn-active-border-color: #b80500;
+}
+
+.btn-outline {
+  --bs-btn-hover-color: var(--bg);
+  --bs-btn-hover-bg: var(--text);
+  --bs-btn-hover-border-color: var(--text);
+  --bs-btn-active-color: var(--bg);
+  --bs-btn-active-bg: var(--text);
+  --bs-btn-active-border-color: var(--text);
+}
+
+/*menu na telefonie (burger)*/
+.menu-toggle {
+  display: none;
+  padding: 0.5rem;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  position: relative;
+  width: 26px;
+  height: 18px;
+  border-top: 3px solid var(--text);
+  border-bottom: 3px solid var(--text);
+}
+
+.menu-toggle span::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 0;
+  right: 0;
+  border-top: 3px solid var(--text);
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+}
+
+@media (min-width: 769px) {
+  header nav.collapse:not(.show) {
+    display: block;
+  }
+}
+
+/*formularz*/
+.form-control,
+.form-select {
+  background-color: var(--surface);
+  border-color: #3a3a42;
+  color: var(--text);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--surface);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(225, 6, 0, 0.25);
+  color: var(--text);
+}
+
+.form-check-input:checked {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.form-check-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(225, 6, 0, 0.25);
+}
+
+.form-label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/*modal*/
+.modal {
+  --bs-modal-bg: var(--surface);
+  --bs-modal-border-color: var(--border);
+  --bs-modal-header-border-color: var(--border);
+  --bs-modal-footer-border-color: var(--border);
+}
+
+.modal-title {
+  font-size: 1.5rem;
+}
+
+.two-col h2 + form {
+  margin-top: 1rem;
 }

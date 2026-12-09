@@ -1,13 +1,13 @@
 # ApexRent – wypożyczalnia samochodów sportowych
 
 Projekt indywidualny z przedmiotu **Techniki WWW**.
-Strona wypożyczalni aut sportowych (np.: Toyota GR Supra, Porsche 911, Nissan GT-R, Chevrolet Corvette C8, Audi R8, Ford Mustang GT).
+Strona wypożyczalni aut sportowych (Toyota GR Supra, Porsche 911, Nissan GT-R, Chevrolet Corvette C8, Audi R8, Ford Mustang GT).
 
 **Autor:** Bastian Can Haltof
 
 ## Technologie
 
-HTML5, CSS3 (Flexbox, Grid), Bootstrap 5, JavaScript (tylko komponenty Bootstrapa).
+HTML5, CSS3 (Flexbox, Grid), Bootstrap 5.3.8 (lokalnie w `css/` i `js/`), JavaScript (komponenty Bootstrapa i krótka walidacja formularza).
 
 ## Struktura projektu
 
@@ -23,7 +23,11 @@ HTML5, CSS3 (Flexbox, Grid), Bootstrap 5, JavaScript (tylko komponenty Bootstrap
 ├── ford-mustang-gt.html
 ├── kontakt.html        # formularz kontaktowy
 ├── css/
+│   ├── bootstrap.min.css
 │   └── style.css
+├── js/
+│   ├── bootstrap.bundle.min.js
+│   └── formularz.js
 ├── img/                # zdjęcia i grafiki
 ├── mockups/            # mockupy (desktop i mobile)
 └── README.md
