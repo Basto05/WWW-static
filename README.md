@@ -69,8 +69,8 @@ Ilustracje aut to rendery z [Car Image API](https://carimage.dev) (plan Free, u�
 - [ ] Zróżnicowana stylizacja tekstu (czcionki, waga, rozmiar)
 
 ### Bootstrap
-- [ ] Formularz kontaktowy
-- [ ] Pop-up (modal) potwierdzenia wysłania formularza
+- [x] Formularz kontaktowy
+- [x] Pop-up (modal) potwierdzenia wysłania formularza
 
 ### Dodatkowo
 - [ ] Pseudoelementy (`::before`, `::after`)
@@ -83,7 +83,7 @@ Ilustracje aut to rendery z [Car Image API](https://carimage.dev) (plan Free, u�
 4. [x] Layout (Flexbox / Grid) i nawigacja
 5. [x] Zdjęcia, karty aut, `alt`
 6. [x] Responsywność
-7. [ ] Bootstrap: formularz i modal
+7. [x] Bootstrap: formularz i modal
 8. [ ] Animacje, `:hover`, `transition`, pseudoelementy
 9. [ ] Dostępność i dopracowanie README
 
