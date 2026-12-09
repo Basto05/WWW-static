@@ -340,3 +340,91 @@ article img {
   gap: 1rem;
   margin: 2rem 0;
 }
+
+/*responsywnosc*/
+
+/*tablet*/
+@media (max-width: 1024px) {
+  header,
+  footer {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  main > section,
+  .hero {
+    padding: 3rem 2rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .two-col {
+    gap: 2rem;
+  }
+}
+
+/*telefon*/
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  header nav ul {
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  main > section,
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  .hero {
+    min-height: 60vh;
+  }
+
+  .hero h1 {
+    max-width: none;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-self: stretch;
+  }
+
+  .cards,
+  .steps,
+  .two-col,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  main > article {
+    margin: 1.5rem 1rem;
+    padding: 1.25rem;
+  }
+
+  dl {
+    gap: 0.5rem 1.5rem;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.5rem 1rem;
+    text-align: center;
+  }
+}

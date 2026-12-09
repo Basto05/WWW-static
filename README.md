@@ -49,7 +49,7 @@ Ilustracje aut to rendery z [Car Image API](https://carimage.dev) (plan Free, u�
 
 ### Budowanie strony
 - [x] Spójność, pragmatyczność i intuicyjność (min. 2 podstrony: strona główna, flota, szczegóły auta, kontakt)
-- [ ] Responsywność (desktop / mobile, media queries)
+- [x] Responsywność (desktop / mobile, media queries)
 - [x] Flexbox lub Grid w CSS
 - [ ] Dostępność (atrybuty `alt`, ARIA, kontrast, nawigacja klawiaturą, skip-link)
 
@@ -78,7 +78,7 @@ Ilustracje aut to rendery z [Car Image API](https://carimage.dev) (plan Free, u�
 3. [x] Paleta kolorów, typografia, style bazowe
 4. [x] Layout (Flexbox / Grid) i nawigacja
 5. [x] Zdjęcia, karty aut, `alt`
-6. [ ] Responsywność
+6. [x] Responsywność
 7. [ ] Bootstrap: formularz i modal
 8. [ ] Animacje, `:hover`, `transition`, pseudoelementy
 9. [ ] Dostępność i dopracowanie README
