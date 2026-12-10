@@ -24,7 +24,8 @@ HTML5, CSS3 (Flexbox, Grid), Bootstrap 5.3.8 (lokalnie w `css/` i `js/`), JavaSc
 ├── kontakt.html        # formularz kontaktowy
 ├── css/
 │   ├── bootstrap.min.css
-│   └── style.css
+│   ├── style.css
+│   └── fonts/          # Oswald (nagłówki)
 ├── js/
 │   ├── bootstrap.bundle.min.js
 │   └── formularz.js
@@ -65,15 +66,15 @@ Ilustracje aut to rendery z [Car Image API](https://carimage.dev) (plan Free, u�
 - [x] Dziedziczenie i różne połączenia selektorów
 - [x] Zdjęcia i grafiki w odpowiednich miejscach (z atrybutem `alt`)
 - [x] Spójna paleta kolorów (czerń, grafit, czerwony akcent `#e10600`)
-- [ ] Pseudoklasy (`:hover`, `:focus`) i płynne przejścia (`transition`)
-- [ ] Zróżnicowana stylizacja tekstu (czcionki, waga, rozmiar)
+- [x] Pseudoklasy (`:hover`, `:focus`) i płynne przejścia (`transition`)
+- [x] Zróżnicowana stylizacja tekstu (czcionki, waga, rozmiar)
 
 ### Bootstrap
 - [x] Formularz kontaktowy
 - [x] Pop-up (modal) potwierdzenia wysłania formularza
 
 ### Dodatkowo
-- [ ] Pseudoelementy (`::before`, `::after`)
+- [x] Pseudoelementy (`::before`, `::after`)
 
 ## Etapy prac
 
@@ -84,7 +85,7 @@ Ilustracje aut to rendery z [Car Image API](https://carimage.dev) (plan Free, u�
 5. [x] Zdjęcia, karty aut, `alt`
 6. [x] Responsywność
 7. [x] Bootstrap: formularz i modal
-8. [ ] Animacje, `:hover`, `transition`, pseudoelementy
+8. [x] Animacje, `:hover`, `transition`, pseudoelementy
 9. [ ] Dostępność i dopracowanie README
 
 ## Uruchomienie
