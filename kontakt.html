@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
     <header>
       <a href="index.html">APEX<span>RENT</span></a>
       <button class="menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Przełącz menu"><span></span></button>
@@ -20,22 +21,23 @@
         </ul>
       </nav>
     </header>
-    <main>
+    <main id="main" tabindex="-1">
       <section class="two-col">
         <h1>Kontakt i rezerwacja</h1>
         <section>
           <h2>Formularz rezerwacji</h2>
+          <p>Pola oznaczone jako wymagane trzeba wypełnić, aby wysłać zapytanie. Telefon i wiadomość są opcjonalne.</p>
           <form id="formularz" class="needs-validation" novalidate>
             <div class="row g-3">
               <div class="col-12">
                 <label for="imie" class="form-label">Imię i nazwisko</label>
-                <input type="text" class="form-control" id="imie" name="imie" autocomplete="name" required>
-                <div class="invalid-feedback">Podaj imię i nazwisko.</div>
+                <input type="text" class="form-control" id="imie" aria-describedby="imie-blad" name="imie" autocomplete="name" required>
+                <div class="invalid-feedback" id="imie-blad">Podaj imię i nazwisko.</div>
               </div>
               <div class="col-md-6">
                 <label for="email" class="form-label">E-mail</label>
-                <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
-                <div class="invalid-feedback">Podaj poprawny adres e-mail.</div>
+                <input type="email" class="form-control" id="email" aria-describedby="email-blad" name="email" autocomplete="email" required>
+                <div class="invalid-feedback" id="email-blad">Podaj poprawny adres e-mail.</div>
               </div>
               <div class="col-md-6">
                 <label for="telefon" class="form-label">Telefon (opcjonalnie)</label>
@@ -43,7 +45,7 @@
               </div>
               <div class="col-12">
                 <label for="auto" class="form-label">Wybrane auto</label>
-                <select class="form-select" id="auto" name="auto" required>
+                <select class="form-select" id="auto" aria-describedby="auto-blad" name="auto" required>
               <option value="" selected disabled>Wybierz auto</option>
               <option value="toyota-gr-supra">Toyota GR Supra</option>
               <option value="porsche-911">Porsche 911 Carrera S</option>
@@ -52,17 +54,17 @@
               <option value="audi-r8">Audi R8 V10</option>
               <option value="ford-mustang-gt">Ford Mustang GT</option>
                 </select>
-                <div class="invalid-feedback">Wybierz auto z listy.</div>
+                <div class="invalid-feedback" id="auto-blad">Wybierz auto z listy.</div>
               </div>
               <div class="col-md-6">
                 <label for="od" class="form-label">Odbiór</label>
-                <input type="date" class="form-control" id="od" name="od" required>
-                <div class="invalid-feedback">Podaj datę odbioru.</div>
+                <input type="date" class="form-control" id="od" aria-describedby="od-blad" name="od" required>
+                <div class="invalid-feedback" id="od-blad">Podaj datę odbioru.</div>
               </div>
               <div class="col-md-6">
                 <label for="do" class="form-label">Zwrot</label>
-                <input type="date" class="form-control" id="do" name="do" required>
-                <div class="invalid-feedback">Podaj datę zwrotu (nie wcześniejszą niż odbiór).</div>
+                <input type="date" class="form-control" id="do" aria-describedby="do-blad" name="do" required>
+                <div class="invalid-feedback" id="do-blad">Podaj datę zwrotu (nie wcześniejszą niż odbiór).</div>
               </div>
               <div class="col-12">
                 <label for="wiadomosc" class="form-label">Wiadomość</label>
@@ -70,9 +72,9 @@
               </div>
               <div class="col-12">
                 <div class="form-check">
-                  <input class="form-check-input" type="checkbox" id="zgoda" required>
+                  <input class="form-check-input" type="checkbox" id="zgoda" aria-describedby="zgoda-blad" required>
                   <label class="form-check-label" for="zgoda">Zgadzam się na kontakt w sprawie rezerwacji.</label>
-                  <div class="invalid-feedback">Zgoda jest wymagana.</div>
+                  <div class="invalid-feedback" id="zgoda-blad">Zgoda jest wymagana.</div>
                 </div>
               </div>
               <div class="col-12">

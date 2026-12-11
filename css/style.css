@@ -763,3 +763,45 @@ article img {
     transition: none !important;
   }
 }
+
+/*dostepnosc*/
+
+/*kolor akcentu dla tekstu - jasniejszy, kontrast min. 4.5:1*/
+:root {
+  --accent-text: #ff4d45;
+}
+
+article > p:nth-of-type(2),
+main > section:first-child > p:first-child,
+ol li h3,
+.steps li::before,
+a[href^="tel"]:hover {
+  color: var(--accent-text);
+}
+
+/*link pomijajacy nawigacje*/
+.skip-link {
+  position: absolute;
+  top: -4rem;
+  left: 1rem;
+  z-index: 2000;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--accent);
+  border-radius: 0 0 4px 4px;
+  color: var(--text);
+  font-weight: 700;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+main:focus {
+  outline: none;
+}
+
+.skip-link:focus-visible {
+  outline-color: var(--text);
+  outline-offset: -3px;
+}

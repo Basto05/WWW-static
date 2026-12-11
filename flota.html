@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
     <header>
       <a href="index.html">APEX<span>RENT</span></a>
       <button class="menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Przełącz menu"><span></span></button>
@@ -20,51 +21,52 @@
         </ul>
       </nav>
     </header>
-    <main>
+    <main id="main" tabindex="-1">
       <section class="cards">
         <h1>Nasza flota</h1>
         <p>Wybierz auto i sprawdź szczegóły.</p>
+        <h2 class="visually-hidden">Dostępne modele</h2>
           <article>
             <img src="img/toyota-supra-front.png" alt="Ilustracja: Toyota GR Supra, widok z przodu" width="975" height="429" loading="lazy">
             <h3>Toyota GR Supra</h3>
             <p>3.0 R6, 387 KM, 0–100 km/h w 4,1 s</p>
             <p>od 1 190 zł / doba</p>
-            <a class="btn btn-outline" href="toyota-gr-supra.html">Szczegóły</a>
+            <a class="btn btn-outline" href="toyota-gr-supra.html" aria-label="Szczegóły: Toyota GR Supra">Szczegóły</a>
           </article>
           <article>
             <img src="img/porsche-911-carrera-s-front.png" alt="Ilustracja: Porsche 911 Carrera S, widok z przodu" width="1000" height="459" loading="lazy">
             <h3>Porsche 911 Carrera S</h3>
             <p>3.0 B6, 450 KM, 0–100 km/h w 3,5 s</p>
             <p>od 1 790 zł / doba</p>
-            <a class="btn btn-outline" href="porsche-911.html">Szczegóły</a>
+            <a class="btn btn-outline" href="porsche-911.html" aria-label="Szczegóły: Porsche 911 Carrera S">Szczegóły</a>
           </article>
           <article>
             <img src="img/nissan-gt-r-front.png" alt="Ilustracja: Nissan GT-R, widok z przodu" width="1000" height="430" loading="lazy">
             <h3>Nissan GT-R</h3>
             <p>3.8 V6, 570 KM, 0–100 km/h w 2,9 s</p>
             <p>od 1 590 zł / doba</p>
-            <a class="btn btn-outline" href="nissan-gt-r.html">Szczegóły</a>
+            <a class="btn btn-outline" href="nissan-gt-r.html" aria-label="Szczegóły: Nissan GT-R">Szczegóły</a>
           </article>
           <article>
             <img src="img/chevrolet-corvette-c8-front.png" alt="Ilustracja: Chevrolet Corvette C8, widok z przodu" width="961" height="387" loading="lazy">
             <h3>Chevrolet Corvette C8</h3>
             <p>6.2 V8, 495 KM, 0–100 km/h w 2,9 s</p>
             <p>od 1 490 zł / doba</p>
-            <a class="btn btn-outline" href="chevrolet-corvette-c8.html">Szczegóły</a>
+            <a class="btn btn-outline" href="chevrolet-corvette-c8.html" aria-label="Szczegóły: Chevrolet Corvette C8">Szczegóły</a>
           </article>
           <article>
             <img src="img/audi-r8-front.png" alt="Ilustracja: Audi R8 V10, widok z przodu" width="1000" height="404" loading="lazy">
             <h3>Audi R8 V10</h3>
             <p>5.2 V10, 570 KM, 0–100 km/h w 3,4 s</p>
             <p>od 2 290 zł / doba</p>
-            <a class="btn btn-outline" href="audi-r8.html">Szczegóły</a>
+            <a class="btn btn-outline" href="audi-r8.html" aria-label="Szczegóły: Audi R8 V10">Szczegóły</a>
           </article>
           <article>
             <img src="img/ford-mustang-gt-front.png" alt="Ilustracja: Ford Mustang GT, widok z przodu" width="1000" height="425" loading="lazy">
             <h3>Ford Mustang GT</h3>
             <p>5.0 V8, 450 KM, 0–100 km/h w 4,3 s</p>
             <p>od 990 zł / doba</p>
-            <a class="btn btn-outline" href="ford-mustang-gt.html">Szczegóły</a>
+            <a class="btn btn-outline" href="ford-mustang-gt.html" aria-label="Szczegóły: Ford Mustang GT">Szczegóły</a>
           </article>
       </section>
     </main>
